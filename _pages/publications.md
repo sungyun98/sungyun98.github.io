@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: "†: co-first author, *: corresponding author"
+description: "<sup>†</sup>co-first author, <sup>*</sup>corresponding author"
 nav: true
 nav_order: 1
 ---
