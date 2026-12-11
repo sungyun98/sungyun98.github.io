@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-11'
+  last_updated: '2026-12-11'
 papers:
   MHnfJY0AAAAJ:2osOgNQ5qMEC:
     citations: 3
@@ -25,18 +25,26 @@ papers:
     citations: 5
     title: Development of the Nanobeam X-ray Experiments instrument at PAL-XFEL
     year: '2025'
+  MHnfJY0AAAAJ:ULOm3_A8WrAC:
+    citations: 0
+    title: "X-\uC120 \uD0C0\uC774\uCF54\uADF8\uB798\uD53D \uC774\uBBF8\uC9D5"
+    year: '2026'
   MHnfJY0AAAAJ:UeHWp8X0CEIC:
     citations: 2
     title: Development of the multiplex imaging chamber at PAL-XFEL
     year: '2024'
   MHnfJY0AAAAJ:W7OEmFMy1HYC:
-    citations: 11
+    citations: 12
     title: Deep-learning real-time phase retrieval of imperfect diffraction patterns from X-ray free-electron lasers
     year: '2025'
   MHnfJY0AAAAJ:YsMSGLbcyi4C:
     citations: 3
     title: Frustrated phonon with charge density wave in vanadium Kagome metal
     year: '2025'
+  MHnfJY0AAAAJ:Zph67rFs4hoC:
+    citations: 0
+    title: Accurate non-iterative phase retrieval for time-resolved coherent diffraction imaging at X-ray free electron lasers
+    year: '2026'
   MHnfJY0AAAAJ:d1gkVwhDpl0C:
     citations: 0
     title: "\uAC70\uB798 \uB124\uD2B8\uC6CC\uD06C \uAE30\uBC18 \uC21C\uC704 \uC2DC\uC2A4\uD15C\uC744 \uC774\uC6A9\uD55C \uC791\uC5C5\uC7A5 \uD0D0\uC9C0"
