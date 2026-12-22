@@ -1,6 +1,7 @@
 {% comment %}
-  Hook of al_folio_core's bib layout: show a bib entry's `note` (e.g. "[In Korean]") after the year, as in the CV.
+  Hook of al_folio_core's bib layout: show a bib entry's `venue_note` (e.g. "[In Korean]") after the year, as in the CV.
+  (Not `note`: the layout already prints `note` on a line of its own.)
 {% endcomment %}
-{% if entry.note %}
-  {% capture entryyear %}{{ entryyear }} {{ entry.note }}{% endcapture %}
+{% if entry.venue_note %}
+  {% capture entryyear %}{{ entryyear }} {{ entry.venue_note }}{% endcapture %}
 {% endif %}

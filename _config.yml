@@ -240,6 +240,7 @@ filtered_bibtex_keywords:
     selected,
     slides,
     supp,
+    venue_note,
     video,
     website,
   ]
